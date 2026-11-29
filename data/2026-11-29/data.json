@@ -1,0 +1,449 @@
+{
+  "fecha": "2026-11-29",
+  "generado_en": "2026-11-29T19:01:07.594231Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Man charged with 16-year-old girl's murder",
+        "resumen": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+        "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 16:20:02 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+        "resumen": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 16:05:05 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+        "resumen": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+        "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 12:45:33 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+        "resumen": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
+        "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 13:38:36 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+        "resumen": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
+        "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 15:50:48 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+        "resumen": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+        "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 14:47:03 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+        "resumen": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 29 Nov 2026 08:54:20 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+        "resumen": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+        "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 26 Nov 2026 19:55:58 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+        "resumen": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
+        "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 27 Nov 2026 00:58:49 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "UK to pay 'participation' fee to deliver EU deals",
+        "resumen": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
+        "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 26 Nov 2026 23:17:12 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Asia made a big AI bet on Nvidia. What happens now?",
+        "resumen": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+        "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 26 Nov 2026 23:08:12 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Why is there a shortage of 'wizard' elevator mechanics?",
+        "resumen": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 27 Nov 2026 00:02:19 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Trump-backed crypto token takes another dive",
+        "resumen": "The WLFI token has fallen more than 90% from its all-time high.",
+        "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+        "publicado": "Sun, 29 Nov 2026 18:38:49 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+        "resumen": "At over $300, the QuietOn are a pricey purchase.",
+        "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+        "publicado": "Sun, 29 Nov 2026 18:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+        "resumen": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+        "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+        "publicado": "Sun, 29 Nov 2026 17:35:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+        "resumen": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+        "publicado": "Sun, 29 Nov 2026 17:06:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "resumen": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "publicado": "Sun, 29 Nov 2026 15:36:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "The best gadgets to gift the readers in your life this holiday season",
+        "resumen": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+        "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "publicado": "Sun, 29 Nov 2026 15:04:15 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+        "resumen": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+        "publicado": "2026-11-29T13:33:42-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+        "resumen": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+        "publicado": "2026-11-29T12:53:06-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+        "resumen": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+        "publicado": "2026-11-29T12:46:36-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "How GoPro built a better action camera at the exact right time",
+        "resumen": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused [&#8230;]",
+        "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+        "publicado": "2026-11-29T12:14:57-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+        "resumen": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+        "publicado": "2026-11-29T12:12:12-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+        "resumen": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here, but [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+        "publicado": "2026-11-29T11:30:00-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7297.49,
+      "cambio_pct": 1.6,
+      "cierre_anterior": 7182.78,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6910.39,
+      "rendimiento_periodo_pct": -5.37,
+      "historico_fechas": [
+        "2026-08-28",
+        "2026-08-31",
+        "2026-09-01",
+        "2026-09-02",
+        "2026-09-03",
+        "2026-09-04",
+        "2026-09-08",
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        7711.76,
+        7686.14,
+        7631.47,
+        7666.6,
+        7747.71,
+        7718.6,
+        7673.52,
+        7636.36,
+        7591.7,
+        7656.98,
+        7619.98,
+        7585.73,
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24129.5,
+      "cambio_pct": 2.31,
+      "cierre_anterior": 23585.8,
+      "historico_fechas": [
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        22617.73,
+        24089.56,
+        23733.54,
+        23585.8,
+        24129.5
+      ]
+    },
+    "dow": {
+      "ultimo": 50774.94,
+      "cambio_pct": 1.18,
+      "cierre_anterior": 50182.95,
+      "historico_fechas": [
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        48147.33,
+        49595.31,
+        50018.7,
+        50182.95,
+        50774.94
+      ]
+    },
+    "vix": {
+      "ultimo": 23.81,
+      "cambio_pct": -11.16,
+      "cierre_anterior": 26.8,
+      "historico_fechas": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        26.62,
+        26.36,
+        28.29,
+        26.8,
+        23.81
+      ]
+    },
+    "oro": {
+      "ultimo": 3668.5,
+      "cambio_pct": 3.75,
+      "cierre_anterior": 3535.8,
+      "historico_fechas": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        3651.4,
+        3561.9,
+        3535.8,
+        3668.5
+      ]
+    },
+    "petroleo": {
+      "ultimo": 83.08,
+      "cambio_pct": -0.72,
+      "cierre_anterior": 83.68,
+      "historico_fechas": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        80.17,
+        82.05,
+        83.68,
+        83.08
+      ]
+    },
+    "btc": {
+      "ultimo": 60564.99,
+      "cambio_pct": 2.1,
+      "cierre_anterior": 59321.42,
+      "historico_fechas": [
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "historico_cierres": [
+        60378.2,
+        60494.71,
+        59866.37,
+        59321.42,
+        60564.99
+      ]
+    },
+    "dxy": {
+      "ultimo": 104.01,
+      "cambio_pct": 0.33,
+      "cierre_anterior": 103.67,
+      "historico_fechas": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
+      ],
+      "historico_cierres": [
+        104.32,
+        103.81,
+        103.67,
+        104.01
+      ]
+    }
+  }
+}
