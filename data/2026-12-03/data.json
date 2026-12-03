@@ -1,0 +1,447 @@
+{
+  "fecha": "2026-12-03",
+  "generado_en": "2026-12-03T13:08:11.553855Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Tech companies issue urgent call for advanced security over AI threat",
+        "resumen": "Firms such as OpenAI and Anthropic are calling for upgrades to encryption following a warning by the NSA.",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 10:52:23 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+        "resumen": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+        "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 09:49:12 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Duke and Duchess of Sussex denied extra police protection",
+        "resumen": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+        "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 09:38:37 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+        "resumen": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+        "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 10:18:30 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Early flu surge sees more patients in hospital than recent years",
+        "resumen": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
+        "url": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 10:39:32 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Watch: Katie would still be alive if killer had not manipulated courts, family say",
+        "resumen": "Family calls for change after killer exploits court with fake debts",
+        "url": "https://www.bbc.co.uk/news/videos/c8y5xgvzv6e7o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 06:12:15 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Electricity grid operator boss resigns as government backs change in leadership",
+        "resumen": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+        "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 13:00:42 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "resumen": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 07:12:58 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Tech companies issue urgent call for advanced security over AI threat",
+        "resumen": "Firms such as OpenAI and Anthropic are calling for upgrades to encryption following a warning by the NSA.",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 10:52:23 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+        "resumen": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+        "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 10:18:30 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+        "resumen": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+        "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 00:01:33 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "'It used to be against my morals': The young defence entrepreneurs",
+        "resumen": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 03 Dec 2026 00:08:05 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+        "resumen": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+        "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+        "publicado": "Thu, 03 Dec 2026 13:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "This geothermal startup is betting lasers can slash drilling costs 95%",
+        "resumen": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+        "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+        "publicado": "Thu, 03 Dec 2026 11:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+        "resumen": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+        "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+        "publicado": "Thu, 03 Dec 2026 05:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "resumen": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "publicado": "Thu, 03 Dec 2026 02:10:36 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "resumen": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "publicado": "Thu, 03 Dec 2026 01:44:59 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+        "resumen": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+        "publicado": "Wed, 02 Dec 2026 22:44:41 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "2026 showed that Windows cannot be Xbox",
+        "resumen": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that they were the future of the entire Xbox [&#8230;]",
+        "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+        "publicado": "2026-12-03T07:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "resumen": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "publicado": "2026-12-03T05:28:30-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+        "resumen": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly [&#8230;]",
+        "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+        "publicado": "2026-12-02T21:27:25-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "GameStop is auctioning off the ‘Game Informer Vault’",
+        "resumen": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as [&#8230;]",
+        "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "publicado": "2026-12-02T18:27:44-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The iPhone Duo might have more hinge issues",
+        "resumen": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the [&#8230;]",
+        "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+        "publicado": "2026-12-02T18:04:30-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+        "resumen": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the [&#8230;]",
+        "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+        "publicado": "2026-12-02T17:02:39-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7401.26,
+      "cambio_pct": -0.04,
+      "cierre_anterior": 7404.2,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6910.39,
+      "rendimiento_periodo_pct": -4.47,
+      "historico_fechas": [
+        "2026-09-03",
+        "2026-09-04",
+        "2026-09-08",
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "historico_cierres": [
+        7747.71,
+        7718.6,
+        7673.52,
+        7636.36,
+        7591.7,
+        7656.98,
+        7619.98,
+        7585.73,
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24689.01,
+      "cambio_pct": -0.45,
+      "cierre_anterior": 24800.05,
+      "historico_fechas": [
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "historico_cierres": [
+        23585.8,
+        24129.5,
+        24479.21,
+        24800.05,
+        24689.01
+      ]
+    },
+    "dow": {
+      "ultimo": 51257.32,
+      "cambio_pct": 0.63,
+      "cierre_anterior": 50935.33,
+      "historico_fechas": [
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "historico_cierres": [
+        50182.95,
+        50774.94,
+        50823.73,
+        50935.33,
+        51257.32
+      ]
+    },
+    "vix": {
+      "ultimo": 21.75,
+      "cambio_pct": 18.34,
+      "cierre_anterior": 18.38,
+      "historico_fechas": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "historico_cierres": [
+        23.81,
+        21.96,
+        19.26,
+        18.38,
+        21.75
+      ]
+    },
+    "oro": {
+      "ultimo": 3779.0,
+      "cambio_pct": 2.7,
+      "cierre_anterior": 3679.5,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "historico_cierres": [
+        3665.8,
+        3627.7,
+        3679.5,
+        3779.0
+      ]
+    },
+    "petroleo": {
+      "ultimo": 85.28,
+      "cambio_pct": -1.97,
+      "cierre_anterior": 86.99,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "historico_cierres": [
+        82.4,
+        86.41,
+        86.99,
+        85.28
+      ]
+    },
+    "btc": {
+      "ultimo": 51412.5,
+      "cambio_pct": -12.66,
+      "cierre_anterior": 58867.99,
+      "historico_fechas": [
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "historico_cierres": [
+        59959.48,
+        59535.66,
+        59621.58,
+        58867.99,
+        51412.5
+      ]
+    },
+    "dxy": {
+      "ultimo": 104.86,
+      "cambio_pct": 0.02,
+      "cierre_anterior": 104.84,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "historico_cierres": [
+        104.39,
+        104.72,
+        104.84,
+        104.86
+      ]
+    }
+  }
+}
