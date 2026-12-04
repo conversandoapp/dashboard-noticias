@@ -1,0 +1,455 @@
+{
+  "fecha": "2026-12-04",
+  "generado_en": "2026-12-04T19:36:56.387999Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+        "resumen": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+        "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 15:32:43 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+        "resumen": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 13:27:20 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Five killed in explosion at Russian nuclear centre, officials say",
+        "resumen": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 18:19:52 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+        "resumen": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 14:19:25 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+        "resumen": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+        "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 18:34:47 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "resumen": "Trump's former national security adviser is sentenced to six months in prison.",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 19:07:37 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "resumen": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 18:33:59 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "OECD upgrades UK growth outlook but  says inflation risks remain",
+        "resumen": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+        "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 12:17:21 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "resumen": "Economists had expected the economy to add 90,000 in the month.",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 14:59:42 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Wall Street to launch all-night share trading",
+        "resumen": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 13:26:00 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "State pension and child maintenance sites back online after cyber-attack",
+        "resumen": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 19:29:18 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Why people see totally different social media comments",
+        "resumen": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+        "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 00:14:54 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "resumen": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+        "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "publicado": "Fri, 04 Dec 2026 18:52:15 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+        "resumen": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+        "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+        "publicado": "Fri, 04 Dec 2026 14:29:53 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Data centers and startups face big changes with new permitting bill",
+        "resumen": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+        "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+        "publicado": "Fri, 04 Dec 2026 14:14:01 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "The biggest obstacle to runaway AI is paying for compute",
+        "resumen": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "publicado": "Fri, 04 Dec 2026 13:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+        "resumen": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+        "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+        "publicado": "Fri, 04 Dec 2026 08:50:43 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "T. Rowe Price raises $880M for late-stage startups",
+        "resumen": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "publicado": "Fri, 04 Dec 2026 00:38:56 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "The Verge’s 2026 holiday gift guide",
+        "resumen": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "publicado": "2026-12-04T14:27:07-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "resumen": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "publicado": "2026-12-04T13:45:03-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+        "resumen": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+        "publicado": "2026-12-04T12:53:03-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Sonos adds iPhone home screen widgets to its iOS app",
+        "resumen": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos [&#8230;]",
+        "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+        "publicado": "2026-12-04T11:00:12-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+        "resumen": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film [&#8230;]",
+        "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+        "publicado": "2026-12-04T11:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Jensen Huang’s testimony does not compute",
+        "resumen": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+        "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+        "publicado": "2026-12-04T10:03:43-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7305.89,
+      "cambio_pct": -1.35,
+      "cierre_anterior": 7405.98,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6910.39,
+      "rendimiento_periodo_pct": -5.35,
+      "historico_fechas": [
+        "2026-09-04",
+        "2026-09-08",
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        7718.6,
+        7673.52,
+        7636.36,
+        7591.7,
+        7656.98,
+        7619.98,
+        7585.73,
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7305.89
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24225.22,
+      "cambio_pct": -2.21,
+      "cierre_anterior": 24773.02,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        24479.21,
+        24800.05,
+        24689.01,
+        24773.02,
+        24225.22
+      ]
+    },
+    "dow": {
+      "ultimo": 50870.96,
+      "cambio_pct": -0.56,
+      "cierre_anterior": 51156.87,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        50823.73,
+        50935.33,
+        51257.32,
+        51156.87,
+        50870.96
+      ]
+    },
+    "vix": {
+      "ultimo": 20.3,
+      "cambio_pct": 9.97,
+      "cierre_anterior": 18.46,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        21.96,
+        19.26,
+        18.38,
+        18.46,
+        20.3
+      ]
+    },
+    "oro": {
+      "ultimo": 3813.4,
+      "cambio_pct": 1.13,
+      "cierre_anterior": 3770.9,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        3665.8,
+        3627.7,
+        3679.5,
+        3770.9,
+        3813.4
+      ]
+    },
+    "petroleo": {
+      "ultimo": 83.12,
+      "cambio_pct": -1.47,
+      "cierre_anterior": 84.36,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        82.4,
+        86.41,
+        86.99,
+        84.36,
+        83.12
+      ]
+    },
+    "btc": {
+      "ultimo": 49145.06,
+      "cambio_pct": -6.85,
+      "cierre_anterior": 52760.89,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        59535.66,
+        59621.58,
+        58867.99,
+        52760.89,
+        49145.06
+      ]
+    },
+    "dxy": {
+      "ultimo": 104.92,
+      "cambio_pct": -0.12,
+      "cierre_anterior": 105.04,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        104.39,
+        104.72,
+        104.84,
+        105.04,
+        104.92
+      ]
+    }
+  }
+}
