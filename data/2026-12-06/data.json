@@ -1,0 +1,447 @@
+{
+  "fecha": "2026-12-06",
+  "generado_en": "2026-12-06T19:04:08.141168Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+        "resumen": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 18:46:09 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "resumen": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 15:00:43 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Business secretary warns against laws to slow AI development",
+        "resumen": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 14:43:37 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Police probe part of Lucy Letby investigation",
+        "resumen": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+        "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 14:06:13 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Two men arrested after girl dies crossing Channel",
+        "resumen": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
+        "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 13:48:30 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "One year on from Bondi Beach shooting, Australia remembers",
+        "resumen": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+        "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 13:04:25 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Business secretary warns against laws to slow AI development",
+        "resumen": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 14:43:37 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "resumen": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 01:04:36 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Do you need a back-up bank account? Why millions of people already have one",
+        "resumen": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+        "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 00:57:49 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Two British men freed after 18 years in Dubai prison",
+        "resumen": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+        "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 06 Dec 2026 11:04:08 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Wall Street to launch all-night share trading",
+        "resumen": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 04 Dec 2026 13:26:00 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Warren Buffett made billions - here's what you can learn from his approach to money",
+        "resumen": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+        "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 05 Dec 2026 01:32:28 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "resumen": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "publicado": "Sun, 06 Dec 2026 17:05:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "resumen": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "publicado": "Sun, 06 Dec 2026 16:32:36 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "resumen": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+        "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "publicado": "Sun, 06 Dec 2026 16:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "resumen": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "publicado": "Sat, 05 Dec 2026 20:22:40 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "resumen": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "publicado": "Sat, 05 Dec 2026 18:51:03 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+        "resumen": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+        "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+        "publicado": "Sat, 05 Dec 2026 17:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "The uncredited father of the CD has died",
+        "resumen": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have [&#8230;]",
+        "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+        "publicado": "2026-12-06T13:25:27-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "YouTube is demonetizing AI music",
+        "resumen": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "publicado": "2026-12-06T11:21:15-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+        "resumen": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, [&#8230;]",
+        "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+        "publicado": "2026-12-06T09:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "There are too many yearly app recaps",
+        "resumen": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't [&#8230;]",
+        "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+        "publicado": "2026-12-06T08:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "resumen": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "publicado": "2026-12-05T17:46:47-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Yo, one of the most pointless apps ever, is back",
+        "resumen": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
+        "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+        "publicado": "2026-12-05T15:55:57-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7297.07,
+      "cambio_pct": -1.47,
+      "cierre_anterior": 7405.98,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6910.39,
+      "rendimiento_periodo_pct": -4.91,
+      "historico_fechas": [
+        "2026-09-08",
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        7673.52,
+        7636.36,
+        7591.7,
+        7656.98,
+        7619.98,
+        7585.73,
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24186.78,
+      "cambio_pct": -2.37,
+      "cierre_anterior": 24773.02,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        24479.21,
+        24800.05,
+        24689.01,
+        24773.02,
+        24186.78
+      ]
+    },
+    "dow": {
+      "ultimo": 50760.79,
+      "cambio_pct": -0.77,
+      "cierre_anterior": 51156.87,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        50823.73,
+        50935.33,
+        51257.32,
+        51156.87,
+        50760.79
+      ]
+    },
+    "vix": {
+      "ultimo": 21.67,
+      "cambio_pct": 17.39,
+      "cierre_anterior": 18.46,
+      "historico_fechas": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        21.96,
+        19.26,
+        18.38,
+        18.46,
+        21.67
+      ]
+    },
+    "oro": {
+      "ultimo": 3783.3,
+      "cambio_pct": 0.33,
+      "cierre_anterior": 3770.9,
+      "historico_fechas": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        3627.7,
+        3679.5,
+        3770.9,
+        3783.3
+      ]
+    },
+    "petroleo": {
+      "ultimo": 83.15,
+      "cambio_pct": -1.43,
+      "cierre_anterior": 84.36,
+      "historico_fechas": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        86.41,
+        86.99,
+        84.36,
+        83.15
+      ]
+    },
+    "btc": {
+      "ultimo": 46149.03,
+      "cambio_pct": 7.28,
+      "cierre_anterior": 43018.34,
+      "historico_fechas": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "historico_cierres": [
+        58867.99,
+        52760.89,
+        45358.29,
+        43018.34,
+        46149.03
+      ]
+    },
+    "dxy": {
+      "ultimo": 104.9,
+      "cambio_pct": -0.13,
+      "cierre_anterior": 105.04,
+      "historico_fechas": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "historico_cierres": [
+        104.72,
+        104.84,
+        105.04,
+        104.9
+      ]
+    }
+  }
+}
