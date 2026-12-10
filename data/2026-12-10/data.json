@@ -1,0 +1,447 @@
+{
+  "fecha": "2026-12-10",
+  "generado_en": "2026-12-10T01:18:20.181382Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+        "resumen": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
+        "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 22:27:25 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+        "resumen": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+        "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 21:52:36 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Andrew Tate charged in UK with sexual activity with a child",
+        "resumen": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+        "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 17:20:29 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+        "resumen": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+        "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 10 Dec 2026 00:31:09 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Named midwife for every woman in England maternity overhaul",
+        "resumen": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
+        "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 22:30:33 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+        "resumen": "Huang's conduct has led to several investigations into Nvidia's operations.",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 23:48:03 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+        "resumen": "Huang's conduct has led to several investigations into Nvidia's operations.",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 23:48:03 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "resumen": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 21:02:37 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Businesses told to patch systems over vulnerability in Microsoft software",
+        "resumen": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 19:05:08 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+        "resumen": "Other personal information including names and dates of birth was compromised in the incident.",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 19:19:54 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+        "resumen": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+        "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 09 Dec 2026 17:45:48 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "More teetotallers, more trade wars - the woes facing California's wine industry",
+        "resumen": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+        "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 10 Dec 2026 00:00:10 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Nvidia just issued a slew of new warnings about problems with its business",
+        "resumen": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "publicado": "Thu, 10 Dec 2026 00:38:14 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Former product chief at X launches trust infrastructure startup called Foil",
+        "resumen": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "publicado": "Wed, 09 Dec 2026 22:26:39 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "resumen": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "publicado": "Wed, 09 Dec 2026 22:19:32 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "resumen": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "publicado": "Wed, 09 Dec 2026 21:48:56 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+        "resumen": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+        "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+        "publicado": "Wed, 09 Dec 2026 21:43:58 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "resumen": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "publicado": "Wed, 09 Dec 2026 21:17:22 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "House House confirms it pulled Untitled Goose Game from Xbox",
+        "resumen": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year [&#8230;]",
+        "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+        "publicado": "2026-12-09T19:45:02-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "resumen": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "publicado": "2026-12-09T18:19:04-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Dune: Part Three ends the trilogy in breathtaking form",
+        "resumen": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is [&#8230;]",
+        "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+        "publicado": "2026-12-09T17:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Just how shady is Trump’s Nvidia stock?",
+        "resumen": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a [&#8230;]",
+        "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+        "publicado": "2026-12-09T16:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The Verge’s 2026 gift guide for dads",
+        "resumen": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+        "publicado": "2026-12-09T15:30:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Here are the shipping deadlines to send your holiday gifts on time",
+        "resumen": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We’ve all been there, and we’d like to help as you plan your next move [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+        "publicado": "2026-12-09T15:00:00-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7258.07,
+      "cambio_pct": 0.01,
+      "cierre_anterior": 7257.08,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6910.39,
+      "rendimiento_periodo_pct": -4.39,
+      "historico_fechas": [
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        7591.7,
+        7656.98,
+        7619.98,
+        7585.73,
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24063.38,
+      "cambio_pct": 0.16,
+      "cierre_anterior": 24026.11,
+      "historico_fechas": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        24773.02,
+        24186.78,
+        23826.04,
+        24026.11,
+        24063.38
+      ]
+    },
+    "dow": {
+      "ultimo": 50735.17,
+      "cambio_pct": -0.01,
+      "cierre_anterior": 50738.8,
+      "historico_fechas": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        51156.87,
+        50760.79,
+        50420.61,
+        50738.8,
+        50735.17
+      ]
+    },
+    "vix": {
+      "ultimo": 20.73,
+      "cambio_pct": -5.04,
+      "cierre_anterior": 21.83,
+      "historico_fechas": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        18.46,
+        21.67,
+        23.26,
+        21.83,
+        20.73
+      ]
+    },
+    "oro": {
+      "ultimo": 3827.3,
+      "cambio_pct": 0.8,
+      "cierre_anterior": 3797.1,
+      "historico_fechas": [
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        3783.3,
+        3784.8,
+        3797.1,
+        3827.3
+      ]
+    },
+    "petroleo": {
+      "ultimo": 82.04,
+      "cambio_pct": -0.3,
+      "cierre_anterior": 82.29,
+      "historico_fechas": [
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        83.15,
+        81.59,
+        82.29,
+        82.04
+      ]
+    },
+    "btc": {
+      "ultimo": 49557.64,
+      "cambio_pct": 4.78,
+      "cierre_anterior": 47297.52,
+      "historico_fechas": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-10"
+      ],
+      "historico_cierres": [
+        46408.95,
+        47403.43,
+        47297.52,
+        49557.64
+      ]
+    },
+    "dxy": {
+      "ultimo": 104.65,
+      "cambio_pct": -0.08,
+      "cierre_anterior": 104.74,
+      "historico_fechas": [
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "historico_cierres": [
+        104.9,
+        104.64,
+        104.74,
+        104.65
+      ]
+    }
+  }
+}
