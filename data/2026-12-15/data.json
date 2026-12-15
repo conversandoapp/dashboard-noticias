@@ -1,0 +1,447 @@
+{
+  "fecha": "2026-12-15",
+  "generado_en": "2026-12-15T08:20:25.875176Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Stories of social care failings enough to make blood boil, says government review",
+        "resumen": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
+        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 07:03:36 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+        "resumen": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.",
+        "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 05:50:23 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "'Some of them I do not like', Trump on G20 leaders",
+        "resumen": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+        "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 07:42:28 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "UK electric vehicle sales target to be cut by government",
+        "resumen": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 14 Dec 2026 22:02:39 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
+        "resumen": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 14 Dec 2026 18:03:33 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
+        "resumen": "BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.",
+        "url": "https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 14 Dec 2026 18:00:56 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Car finance compensation scheme abandoned after watchdog errors",
+        "resumen": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 08:16:28 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Pay growth fails to outstrip price rises for first time in more than three years",
+        "resumen": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+        "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 08:03:51 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+        "resumen": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+        "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 00:55:35 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "UK electric vehicle sales target to be cut by government",
+        "resumen": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 14 Dec 2026 22:02:39 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Billionaire Warren Buffett leaves millions for longtime employees",
+        "resumen": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+        "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 14 Dec 2026 23:27:58 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Will the Nvidia scandal help rival chip makers?",
+        "resumen": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+        "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 00:03:13 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+        "resumen": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+        "publicado": "Tue, 15 Dec 2026 01:06:42 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "resumen": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "publicado": "Tue, 15 Dec 2026 00:46:47 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+        "resumen": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+        "publicado": "Mon, 14 Dec 2026 23:13:28 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "resumen": "Perplexity's pivot to enterprise AI is working.",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "publicado": "Mon, 14 Dec 2026 20:41:52 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "resumen": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "publicado": "Mon, 14 Dec 2026 19:38:11 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "resumen": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "publicado": "Mon, 14 Dec 2026 19:32:28 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "State AGs sue to block federal rule governing sports betting on prediction markets",
+        "resumen": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [&#8230;]",
+        "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+        "publicado": "2026-12-14T18:29:12-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Kodiak launches daily driverless freight runs in Texas",
+        "resumen": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, [&#8230;]",
+        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "publicado": "2026-12-14T17:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The EPA is about to pull the plug on 30 years of environmental records",
+        "resumen": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save [&#8230;]",
+        "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+        "publicado": "2026-12-14T15:48:44-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "One label is about to change how you shop online",
+        "resumen": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency [&#8230;]",
+        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+        "publicado": "2026-12-14T14:41:50-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "resumen": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "publicado": "2026-12-14T14:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Apple’s iOS 27.3 update expands Siri AI",
+        "resumen": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "publicado": "2026-12-14T13:32:19-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 6984.58,
+      "cambio_pct": -1.15,
+      "cierre_anterior": 7066.17,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6910.39,
+      "rendimiento_periodo_pct": -7.92,
+      "historico_fechas": [
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "historico_cierres": [
+        7585.73,
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 23308.75,
+      "cambio_pct": -1.18,
+      "cierre_anterior": 23587.96,
+      "historico_fechas": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "historico_cierres": [
+        24026.11,
+        24063.38,
+        23334.34,
+        23587.96,
+        23308.75
+      ]
+    },
+    "dow": {
+      "ultimo": 48499.55,
+      "cambio_pct": -1.01,
+      "cierre_anterior": 48993.88,
+      "historico_fechas": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "historico_cierres": [
+        50738.8,
+        50735.17,
+        49148.59,
+        48993.88,
+        48499.55
+      ]
+    },
+    "vix": {
+      "ultimo": 24.61,
+      "cambio_pct": 5.85,
+      "cierre_anterior": 23.25,
+      "historico_fechas": [
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "historico_cierres": [
+        20.73,
+        26.23,
+        23.25,
+        24.61
+      ]
+    },
+    "oro": {
+      "ultimo": 3726.4,
+      "cambio_pct": 1.0,
+      "cierre_anterior": 3689.6,
+      "historico_fechas": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        3745.8,
+        3743.7,
+        3689.6,
+        3726.4
+      ]
+    },
+    "petroleo": {
+      "ultimo": 77.85,
+      "cambio_pct": 0.43,
+      "cierre_anterior": 77.52,
+      "historico_fechas": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        81.91,
+        77.2,
+        77.52,
+        77.85
+      ]
+    },
+    "btc": {
+      "ultimo": 43888.12,
+      "cambio_pct": -3.96,
+      "cierre_anterior": 45696.64,
+      "historico_fechas": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        46930.45,
+        47602.06,
+        47585.77,
+        45696.64,
+        43888.12
+      ]
+    },
+    "dxy": {
+      "ultimo": 105.95,
+      "cambio_pct": 0.02,
+      "cierre_anterior": 105.92,
+      "historico_fechas": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        105.67,
+        105.51,
+        105.92,
+        105.95
+      ]
+    }
+  }
+}
