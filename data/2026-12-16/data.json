@@ -1,0 +1,447 @@
+{
+  "fecha": "2026-12-16",
+  "generado_en": "2026-12-16T04:57:08.036613Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+        "resumen": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+        "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 22:00:03 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+        "resumen": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 22:17:57 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "resumen": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 16 Dec 2026 04:49:00 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "resumen": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 18:22:58 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Tesco plans grocery deliveries by drone",
+        "resumen": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 16 Dec 2026 00:16:03 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "US immigration agent charged with murder over Alex Pretti shooting",
+        "resumen": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 16 Dec 2026 00:07:01 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Tesco plans grocery deliveries by drone",
+        "resumen": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 16 Dec 2026 00:16:03 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+        "resumen": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 16 Dec 2026 03:00:46 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "resumen": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 13:07:23 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+        "resumen": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 16:46:39 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Pay growth fails to outstrip price rises for first time in more than three years",
+        "resumen": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+        "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 08:44:20 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Will the Nvidia scandal help rival chip makers?",
+        "resumen": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+        "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 15 Dec 2026 00:03:13 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "resumen": "Muse app will be available only on iOS in India at launch",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "publicado": "Wed, 16 Dec 2026 03:42:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+        "resumen": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+        "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+        "publicado": "Wed, 16 Dec 2026 00:30:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+        "resumen": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+        "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+        "publicado": "Wed, 16 Dec 2026 00:28:40 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "resumen": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "publicado": "Tue, 15 Dec 2026 23:48:41 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "resumen": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "publicado": "Tue, 15 Dec 2026 23:35:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "resumen": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "publicado": "Tue, 15 Dec 2026 21:34:10 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Sky blue is the future of LG’s RGB LED TVs",
+        "resumen": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
+        "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+        "publicado": "2026-12-15T20:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Gemini’s computer use is now free on Mac",
+        "resumen": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "publicado": "2026-12-15T16:45:14-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The New York Times reaches AI licensing deal with Google",
+        "resumen": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]",
+        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "publicado": "2026-12-15T16:09:49-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Skylight’s latest smart calendars have returned to their best price of the year",
+        "resumen": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+        "publicado": "2026-12-15T15:30:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Grand Theft Auto VI on PS5 is discounted for the first time",
+        "resumen": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+        "publicado": "2026-12-15T14:33:05-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Bluesky gets an edit button",
+        "resumen": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &#62; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images [&#8230;]",
+        "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+        "publicado": "2026-12-15T14:15:36-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 6893.46,
+      "cambio_pct": -1.3,
+      "cierre_anterior": 6984.58,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6893.46,
+      "rendimiento_periodo_pct": -8.72,
+      "historico_fechas": [
+        "2026-09-16",
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        7551.81,
+        7637.76,
+        7650.5,
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 23106.43,
+      "cambio_pct": -0.87,
+      "cierre_anterior": 23308.75,
+      "historico_fechas": [
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        24063.38,
+        23334.34,
+        23587.96,
+        23308.75,
+        23106.43
+      ]
+    },
+    "dow": {
+      "ultimo": 47713.51,
+      "cambio_pct": -1.62,
+      "cierre_anterior": 48499.55,
+      "historico_fechas": [
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        50735.17,
+        49148.59,
+        48993.88,
+        48499.55,
+        47713.51
+      ]
+    },
+    "vix": {
+      "ultimo": 25.4,
+      "cambio_pct": 3.21,
+      "cierre_anterior": 24.61,
+      "historico_fechas": [
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        20.73,
+        26.23,
+        23.25,
+        24.61,
+        25.4
+      ]
+    },
+    "oro": {
+      "ultimo": 3706.7,
+      "cambio_pct": 0.46,
+      "cierre_anterior": 3689.6,
+      "historico_fechas": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        3745.8,
+        3743.7,
+        3689.6,
+        3706.7
+      ]
+    },
+    "petroleo": {
+      "ultimo": 76.57,
+      "cambio_pct": -1.23,
+      "cierre_anterior": 77.52,
+      "historico_fechas": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        81.91,
+        77.2,
+        77.52,
+        76.57
+      ]
+    },
+    "btc": {
+      "ultimo": 44946.09,
+      "cambio_pct": -1.64,
+      "cierre_anterior": 45696.64,
+      "historico_fechas": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-16"
+      ],
+      "historico_cierres": [
+        47602.06,
+        47585.77,
+        45696.64,
+        44946.09
+      ]
+    },
+    "dxy": {
+      "ultimo": 106.01,
+      "cambio_pct": 0.09,
+      "cierre_anterior": 105.92,
+      "historico_fechas": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "historico_cierres": [
+        105.67,
+        105.51,
+        105.92,
+        106.01
+      ]
+    }
+  }
+}
