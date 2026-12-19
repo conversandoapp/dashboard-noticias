@@ -1,0 +1,455 @@
+{
+  "fecha": "2026-12-19",
+  "generado_en": "2026-12-19T15:42:44.572722Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "resumen": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 19 Dec 2026 15:05:05 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Cambridge chancellor denies misconduct towards students after university investigation",
+        "resumen": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+        "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 19 Dec 2026 14:49:15 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Glasgow carnival ride accident 'was like watching a car crash'",
+        "resumen": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
+        "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 19 Dec 2026 12:59:24 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+        "resumen": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+        "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 19 Dec 2026 10:21:20 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+        "resumen": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 19 Dec 2026 12:37:58 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+        "resumen": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+        "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sat, 19 Dec 2026 13:17:05 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "resumen": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 18 Dec 2026 12:20:42 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Huge demand for Grand Theft Auto VI drives up shop sales",
+        "resumen": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 18 Dec 2026 10:28:56 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Why some cyclists run red lights - and what could stop them",
+        "resumen": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 18 Dec 2026 00:01:55 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "We have never seen this many cyber-attacks. This is why they're happening",
+        "resumen": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 18 Dec 2026 16:25:48 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "resumen": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 18 Dec 2026 08:12:12 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Amazon versus Walmart – the race for faster delivery",
+        "resumen": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+        "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Fri, 18 Dec 2026 00:02:50 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Cybersecurity leaders are not alright",
+        "resumen": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+        "publicado": "Sat, 19 Dec 2026 02:45:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "What Colossal didn’t say about its dire wolves",
+        "resumen": "The dire wolf story is coming apart.",
+        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+        "publicado": "Sat, 19 Dec 2026 01:10:18 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "resumen": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "publicado": "Fri, 18 Dec 2026 23:43:27 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+        "resumen": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+        "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+        "publicado": "Fri, 18 Dec 2026 22:30:13 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "resumen": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "publicado": "Fri, 18 Dec 2026 22:19:44 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "resumen": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "publicado": "Fri, 18 Dec 2026 20:48:26 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "The Verge’s 2026 holiday gift guide for kids",
+        "resumen": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+        "publicado": "2026-12-19T10:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The year AI got better, and the backlash got worse",
+        "resumen": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "publicado": "2026-12-19T10:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Of course AI can’t make GTA VI",
+        "resumen": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "publicado": "2026-12-19T09:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+        "resumen": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [&#8230;]",
+        "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+        "publicado": "2026-12-19T09:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Our favorite Installer things of 2026",
+        "resumen": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "publicado": "2026-12-19T08:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "resumen": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+        "publicado": "2026-12-18T18:47:42-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7301.33,
+      "cambio_pct": 1.46,
+      "cierre_anterior": 7196.6,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6893.46,
+      "rendimiento_periodo_pct": -5.97,
+      "historico_fechas": [
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24888.18,
+      "cambio_pct": 1.92,
+      "cierre_anterior": 24420.18,
+      "historico_fechas": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        23308.75,
+        23106.43,
+        23448.5,
+        24420.18,
+        24888.18
+      ]
+    },
+    "dow": {
+      "ultimo": 49574.63,
+      "cambio_pct": 1.23,
+      "cierre_anterior": 48973.79,
+      "historico_fechas": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        48499.55,
+        47713.51,
+        47916.42,
+        48973.79,
+        49574.63
+      ]
+    },
+    "vix": {
+      "ultimo": 17.39,
+      "cambio_pct": -14.67,
+      "cierre_anterior": 20.38,
+      "historico_fechas": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        24.61,
+        25.4,
+        23.77,
+        20.38,
+        17.39
+      ]
+    },
+    "oro": {
+      "ultimo": 3677.9,
+      "cambio_pct": -1.52,
+      "cierre_anterior": 3734.6,
+      "historico_fechas": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        3689.6,
+        3738.1,
+        3638.8,
+        3734.6,
+        3677.9
+      ]
+    },
+    "petroleo": {
+      "ultimo": 81.25,
+      "cambio_pct": -0.32,
+      "cierre_anterior": 81.51,
+      "historico_fechas": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        77.52,
+        76.08,
+        78.34,
+        81.51,
+        81.25
+      ]
+    },
+    "btc": {
+      "ultimo": 47342.24,
+      "cambio_pct": 3.59,
+      "cierre_anterior": 45702.83,
+      "historico_fechas": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "historico_cierres": [
+        44234.39,
+        43988.54,
+        44772.54,
+        45702.83,
+        47342.24
+      ]
+    },
+    "dxy": {
+      "ultimo": 106.29,
+      "cambio_pct": 0.23,
+      "cierre_anterior": 106.05,
+      "historico_fechas": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "historico_cierres": [
+        105.92,
+        105.72,
+        106.62,
+        106.05,
+        106.29
+      ]
+    }
+  }
+}
