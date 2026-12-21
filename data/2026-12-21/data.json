@@ -1,0 +1,451 @@
+{
+  "fecha": "2026-12-21",
+  "generado_en": "2026-12-21T20:04:56.120545Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+        "resumen": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 19:25:27 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+        "resumen": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+        "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 17:07:34 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "PM vows to take action after anonymous briefings against the King",
+        "resumen": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+        "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 12:58:47 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+        "resumen": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+        "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 18:17:47 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Listen: Andrew heard in background of 'hostile threat' 999 call",
+        "resumen": "A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.",
+        "url": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 17:55:02 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Two rides shut down by inspectors day before Glasgow carnival accident",
+        "resumen": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides.",
+        "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 17:15:26 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "China vows measures against US laws to restrict AI chip exports",
+        "resumen": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 15:54:41 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+        "resumen": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 00:43:14 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "resumen": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 14:53:39 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "'Dunesday' helps smash US box office record with $465m weekend",
+        "resumen": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Sun, 20 Dec 2026 20:05:13 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "South East Water shareholders exploring possible sale",
+        "resumen": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+        "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 10:50:14 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "We're optimistic about the new Spanish government",
+        "resumen": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+        "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Mon, 21 Dec 2026 00:27:51 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "resumen": "Pricing will remain the same for both models.",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "publicado": "Mon, 21 Dec 2026 19:30:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Another AI employee leaves Google over frontier pacing concerns",
+        "resumen": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "publicado": "Mon, 21 Dec 2026 18:13:37 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "resumen": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "publicado": "Mon, 21 Dec 2026 18:05:35 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Proton takes on Google Translate with a privacy-focused translation service",
+        "resumen": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "publicado": "Mon, 21 Dec 2026 17:42:29 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Earendil releases Pi Roam, an open source agentic operating system",
+        "resumen": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "publicado": "Mon, 21 Dec 2026 17:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "resumen": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "publicado": "Mon, 21 Dec 2026 16:42:11 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Anthropic debuts new models with controversial restrictions on AI research",
+        "resumen": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "publicado": "2026-12-21T14:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+        "resumen": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+        "publicado": "2026-12-21T12:57:29-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Coinbase customers’ identity verification data was exposed in a data breach",
+        "resumen": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [&#8230;]",
+        "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+        "publicado": "2026-12-21T12:22:16-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+        "resumen": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates [&#8230;]",
+        "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+        "publicado": "2026-12-21T10:45:26-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The AirPods Max 2 are still down to their lowest price",
+        "resumen": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+        "publicado": "2026-12-21T10:42:24-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "resumen": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "publicado": "2026-12-21T10:00:00-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7337.77,
+      "cambio_pct": 0.5,
+      "cierre_anterior": 7301.33,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6893.46,
+      "rendimiento_periodo_pct": -5.5,
+      "historico_fechas": [
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        7764.7,
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33,
+        7337.77
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24954.39,
+      "cambio_pct": 0.27,
+      "cierre_anterior": 24888.18,
+      "historico_fechas": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        23106.43,
+        23448.5,
+        24420.18,
+        24888.18,
+        24954.39
+      ]
+    },
+    "dow": {
+      "ultimo": 49778.08,
+      "cambio_pct": 0.41,
+      "cierre_anterior": 49574.63,
+      "historico_fechas": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        47713.51,
+        47916.42,
+        48973.79,
+        49574.63,
+        49778.08
+      ]
+    },
+    "vix": {
+      "ultimo": 17.05,
+      "cambio_pct": -1.96,
+      "cierre_anterior": 17.39,
+      "historico_fechas": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        25.4,
+        23.77,
+        20.38,
+        17.39,
+        17.05
+      ]
+    },
+    "oro": {
+      "ultimo": 3636.4,
+      "cambio_pct": -1.13,
+      "cierre_anterior": 3677.9,
+      "historico_fechas": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        3638.8,
+        3734.6,
+        3677.9,
+        3636.4
+      ]
+    },
+    "petroleo": {
+      "ultimo": 81.54,
+      "cambio_pct": 0.36,
+      "cierre_anterior": 81.25,
+      "historico_fechas": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        78.34,
+        81.51,
+        81.25,
+        81.54
+      ]
+    },
+    "btc": {
+      "ultimo": 44687.71,
+      "cambio_pct": -3.7,
+      "cierre_anterior": 46406.33,
+      "historico_fechas": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        44772.54,
+        45702.83,
+        47046.84,
+        46406.33,
+        44687.71
+      ]
+    },
+    "dxy": {
+      "ultimo": 106.16,
+      "cambio_pct": -0.12,
+      "cierre_anterior": 106.29,
+      "historico_fechas": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "historico_cierres": [
+        106.62,
+        106.05,
+        106.29,
+        106.16
+      ]
+    }
+  }
+}
