@@ -1,0 +1,451 @@
+{
+  "fecha": "2026-12-22",
+  "generado_en": "2026-12-22T17:51:36.276740Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Sixth man jailed for sexual abuse of Joanne Young",
+        "resumen": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
+        "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 14:15:43 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Burnham says men and boys need to call out abuse after Joanne Young case",
+        "resumen": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+        "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 17:29:00 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Man convicted of threatening Andrew Mountbatten-Windsor",
+        "resumen": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+        "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 16:02:27 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "resumen": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 15:18:27 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Six members of Maradona's medical team guilty of contributing to his death",
+        "resumen": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+        "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 16:48:48 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Festive 1p supermarket veg sale causes farmer fury",
+        "resumen": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+        "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 15:02:11 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Festive 1p supermarket veg sale causes farmer fury",
+        "resumen": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+        "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 15:02:11 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "China and EU criticise US move to restrict AI chip exports",
+        "resumen": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 14:38:28 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "UK government borrows less than expected in November",
+        "resumen": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+        "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 10:32:49 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Roblox sued for 'empty promises' over child safety",
+        "resumen": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 11:56:42 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "'They could end up being your boss': The risks and rewards of workplace romances",
+        "resumen": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+        "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 00:01:13 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+        "resumen": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+        "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Tue, 22 Dec 2026 07:28:17 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "resumen": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+        "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "publicado": "Tue, 22 Dec 2026 17:21:13 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "resumen": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "publicado": "Tue, 22 Dec 2026 16:41:50 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "FTC sues Roblox for allegedly deceiving parents about child safety",
+        "resumen": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+        "publicado": "Tue, 22 Dec 2026 16:36:21 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "resumen": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "publicado": "Tue, 22 Dec 2026 15:45:15 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Are we in the middle of the next crypto war?",
+        "resumen": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "publicado": "Tue, 22 Dec 2026 15:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "resumen": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "publicado": "Tue, 22 Dec 2026 13:33:18 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+        "resumen": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+        "publicado": "2026-12-22T12:49:44-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Amazon is now knocking more than 80 percent off select streaming services",
+        "resumen": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+        "publicado": "2026-12-22T11:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "FTC sues Roblox for allegedly misleading parents about child safety",
+        "resumen": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, [&#8230;]",
+        "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+        "publicado": "2026-12-22T10:19:40-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Cheap stuff that doesn’t suck, take 4",
+        "resumen": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+        "publicado": "2026-12-22T09:44:11-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+        "resumen": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
+        "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+        "publicado": "2026-12-22T09:09:36-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "resumen": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "publicado": "2026-12-22T08:27:18-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7293.12,
+      "cambio_pct": -0.76,
+      "cierre_anterior": 7349.16,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6893.46,
+      "rendimiento_periodo_pct": -6.07,
+      "historico_fechas": [
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        7764.64,
+        7706.03,
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33,
+        7349.16,
+        7293.12
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 24629.62,
+      "cambio_pct": -1.55,
+      "cierre_anterior": 25017.28,
+      "historico_fechas": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        23448.5,
+        24420.18,
+        24888.18,
+        25017.28,
+        24629.62
+      ]
+    },
+    "dow": {
+      "ultimo": 49666.55,
+      "cambio_pct": -0.27,
+      "cierre_anterior": 49799.83,
+      "historico_fechas": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        47916.42,
+        48973.79,
+        49574.63,
+        49799.83,
+        49666.55
+      ]
+    },
+    "vix": {
+      "ultimo": 18.07,
+      "cambio_pct": 6.29,
+      "cierre_anterior": 17.0,
+      "historico_fechas": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        23.77,
+        20.38,
+        17.39,
+        17.0,
+        18.07
+      ]
+    },
+    "oro": {
+      "ultimo": 3604.4,
+      "cambio_pct": -0.87,
+      "cierre_anterior": 3635.9,
+      "historico_fechas": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        3734.6,
+        3677.9,
+        3635.9,
+        3604.4
+      ]
+    },
+    "petroleo": {
+      "ultimo": 84.38,
+      "cambio_pct": 2.98,
+      "cierre_anterior": 81.94,
+      "historico_fechas": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        81.51,
+        81.25,
+        81.94,
+        84.38
+      ]
+    },
+    "btc": {
+      "ultimo": 45116.67,
+      "cambio_pct": 0.29,
+      "cierre_anterior": 44984.32,
+      "historico_fechas": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        45702.83,
+        47046.84,
+        46406.33,
+        44984.32,
+        45116.67
+      ]
+    },
+    "dxy": {
+      "ultimo": 106.17,
+      "cambio_pct": 0.01,
+      "cierre_anterior": 106.16,
+      "historico_fechas": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "historico_cierres": [
+        106.05,
+        106.29,
+        106.16,
+        106.17
+      ]
+    }
+  }
+}
