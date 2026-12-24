@@ -1,0 +1,451 @@
+{
+  "fecha": "2026-12-24",
+  "generado_en": "2026-12-24T17:34:19.066015Z",
+  "noticias": {
+    "mundo": [
+      {
+        "titulo": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "resumen": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 17:14:35 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+        "resumen": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+        "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 12:22:55 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Drone restrictions introduced at over 150 UK defence sites",
+        "resumen": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+        "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 09:11:03 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+        "resumen": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+        "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 12:08:05 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Who died in 2026? Notable deaths of the year",
+        "resumen": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+        "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 00:09:06 GMT",
+        "fuente": "BBC News"
+      },
+      {
+        "titulo": "Nasa shares image of 'Christmas Tree' star cluster",
+        "resumen": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 14:22:48 GMT",
+        "fuente": "BBC News"
+      }
+    ],
+    "negocios": [
+      {
+        "titulo": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "resumen": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+        "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 15:28:06 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Sale of Meta smart glasses banned in Netherlands",
+        "resumen": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 16:40:54 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "US and China agree to extend trade truce by six months",
+        "resumen": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 14:25:11 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Giant airship company goes into administration",
+        "resumen": "The company says it has been unable to secure the necessary funding to take it into production.",
+        "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 13:34:28 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "Pet owners given more information on vet costs as reforms kick in",
+        "resumen": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+        "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+        "publicado": "Wed, 23 Dec 2026 15:14:00 GMT",
+        "fuente": "BBC Business"
+      },
+      {
+        "titulo": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "resumen": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "publicado": "Thu, 24 Dec 2026 03:20:17 GMT",
+        "fuente": "BBC Business"
+      }
+    ],
+    "tecnologia": [
+      {
+        "titulo": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "resumen": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+        "publicado": "Thu, 24 Dec 2026 16:38:02 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Why tech made us feel insane this year",
+        "resumen": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "publicado": "Thu, 24 Dec 2026 16:01:28 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "resumen": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "publicado": "Thu, 24 Dec 2026 15:40:17 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Popular to-do app Things now works with ChatGPT and Claude",
+        "resumen": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "publicado": "Thu, 24 Dec 2026 15:00:00 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "resumen": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "publicado": "Thu, 24 Dec 2026 13:45:26 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "resumen": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "publicado": "Wed, 23 Dec 2026 22:19:38 +0000",
+        "fuente": "TechCrunch"
+      },
+      {
+        "titulo": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+        "resumen": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+        "publicado": "2026-12-24T10:30:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "resumen": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "publicado": "2026-12-24T08:08:03-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+        "resumen": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+        "publicado": "2026-12-24T08:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "resumen": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "publicado": "2026-12-24T07:34:55-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The night sky is not your server farm",
+        "resumen": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "publicado": "2026-12-24T07:00:00-05:00",
+        "fuente": "The Verge"
+      },
+      {
+        "titulo": "The FCC is retroactively banning ‘DJI white-label’ products",
+        "resumen": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall [&#8230;]",
+        "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+        "publicado": "2026-12-24T06:27:03-05:00",
+        "fuente": "The Verge"
+      }
+    ]
+  },
+  "mercados": {
+    "sp500": {
+      "ultimo": 7430.23,
+      "cambio_pct": 0.7,
+      "cierre_anterior": 7378.44,
+      "maximo_periodo": 7818.93,
+      "minimo_periodo": 6893.46,
+      "rendimiento_periodo_pct": -3.56,
+      "historico_fechas": [
+        "2026-09-24",
+        "2026-09-25",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        7704.13,
+        7743.41,
+        7683.69,
+        7670.84,
+        7651.54,
+        7666.45,
+        7722.72,
+        7773.95,
+        7818.93,
+        7801.77,
+        7765.36,
+        7811.54,
+        7807.24,
+        7805.45,
+        7718.94,
+        7744.06,
+        7659.44,
+        7690.73,
+        7712.57,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33,
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.23
+      ]
+    },
+    "nasdaq": {
+      "ultimo": 25196.12,
+      "cambio_pct": 0.67,
+      "cierre_anterior": 25028.96,
+      "historico_fechas": [
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        24888.18,
+        25017.28,
+        24745.98,
+        25028.96,
+        25196.12
+      ]
+    },
+    "dow": {
+      "ultimo": 50511.7,
+      "cambio_pct": 0.81,
+      "cierre_anterior": 50106.46,
+      "historico_fechas": [
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        49574.63,
+        49799.83,
+        49781.23,
+        50106.46,
+        50511.7
+      ]
+    },
+    "vix": {
+      "ultimo": 14.96,
+      "cambio_pct": -4.59,
+      "cierre_anterior": 15.68,
+      "historico_fechas": [
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        17.39,
+        17.0,
+        17.35,
+        15.68,
+        14.96
+      ]
+    },
+    "oro": {
+      "ultimo": 3648.5,
+      "cambio_pct": 0.83,
+      "cierre_anterior": 3618.6,
+      "historico_fechas": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        3635.9,
+        3607.3,
+        3618.6,
+        3648.5
+      ]
+    },
+    "petroleo": {
+      "ultimo": 81.16,
+      "cambio_pct": -0.16,
+      "cierre_anterior": 81.29,
+      "historico_fechas": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        81.94,
+        84.34,
+        81.29,
+        81.16
+      ]
+    },
+    "btc": {
+      "ultimo": 49597.4,
+      "cambio_pct": 5.53,
+      "cierre_anterior": 46998.79,
+      "historico_fechas": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        46406.33,
+        44984.32,
+        47983.52,
+        46998.79,
+        49597.4
+      ]
+    },
+    "dxy": {
+      "ultimo": 106.06,
+      "cambio_pct": -0.29,
+      "cierre_anterior": 106.37,
+      "historico_fechas": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "historico_cierres": [
+        106.16,
+        106.11,
+        106.37,
+        106.06
+      ]
+    }
+  }
+}
